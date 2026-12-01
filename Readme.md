@@ -1,0 +1,1 @@
+NAHPO Autonomous Mission Planner is an open-source Windows Ground Control Station for F450 UAVs using Pixhawk 2.4.8 and ArduPilot. It integrates MAVLink communication, real-time telemetry, autonomous waypoint and grid-based mission planning, obstacle-aware navigation, computer vision and flight-controller calibration.
